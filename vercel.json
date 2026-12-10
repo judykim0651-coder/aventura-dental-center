@@ -6,6 +6,321 @@
   "outputDirectory": ".",
   "redirects": [
     {
+      "source": "/locations/hallandale-beach",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/hallandale-beach.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/hallandale-beach",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/north-miami-beach",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/north-miami-beach.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/north-miami-beach",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/golden-beach",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/golden-beach.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/golden-beach",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/sunny-isles-beach",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/sunny-isles-beach.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/sunny-isles-beach",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/hollywood",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/hollywood.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/hollywood",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/aventura-lakes",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/aventura-lakes.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/aventura-lakes",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/ojus",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/ojus.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/ojus",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/greynolds-park",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/greynolds-park.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/greynolds-park",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/eastern-shores",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/eastern-shores.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/eastern-shores",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/biscayne-gardens",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/biscayne-gardens.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/biscayne-gardens",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/pembroke-park",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/pembroke-park.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/pembroke-park",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/ives-estates",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/ives-estates.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/ives-estates",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/aventura",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/aventura.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/aventura",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/highland-lakes",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/highland-lakes.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/highland-lakes",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/miami-gardens",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/miami-gardens.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/miami-gardens",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/hallandale-beach.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/hallandale-beach",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/north-miami-beach.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/north-miami-beach",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/golden-beach.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/golden-beach",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/sunny-isles-beach.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/sunny-isles-beach",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/hollywood.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/hollywood",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/pembroke-park.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/pembroke-park",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/ives-estates.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/ives-estates",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/aventura.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/aventura",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/miami-gardens.html",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/miami-gardens",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
       "source": "/services/dental-cleaning-and-examinations",
       "destination": "/services/dental-cleaning-examinations",
       "permanent": true
@@ -117,53 +432,53 @@
     },
     {
       "source": "/locations/florida/aventura/:rest*",
-      "destination": "/locations/aventura",
-      "permanent": true
+      "destination": "/locations",
+      "statusCode": 301
     },
     {
       "source": "/locations/florida/hallandale-beach/:rest*",
-      "destination": "/locations/hallandale-beach",
-      "permanent": true
+      "destination": "/locations",
+      "statusCode": 301
     },
     {
       "source": "/locations/florida/north-miami-beach/:rest*",
-      "destination": "/locations/north-miami-beach",
-      "permanent": true
+      "destination": "/locations",
+      "statusCode": 301
     },
     {
       "source": "/locations/florida/sunny-isles-beach/:rest*",
-      "destination": "/locations/sunny-isles-beach",
-      "permanent": true
+      "destination": "/locations",
+      "statusCode": 301
     },
     {
       "source": "/locations/florida/golden-beach/:rest*",
-      "destination": "/locations/golden-beach",
-      "permanent": true
+      "destination": "/locations",
+      "statusCode": 301
     },
     {
       "source": "/locations/florida/hollywood/:rest*",
-      "destination": "/locations/hollywood",
-      "permanent": true
+      "destination": "/locations",
+      "statusCode": 301
     },
     {
       "source": "/locations/florida/miami-gardens/:rest*",
-      "destination": "/locations/miami-gardens",
-      "permanent": true
+      "destination": "/locations",
+      "statusCode": 301
     },
     {
       "source": "/locations/florida/pembroke-park/:rest*",
-      "destination": "/locations/pembroke-park",
-      "permanent": true
+      "destination": "/locations",
+      "statusCode": 301
     },
     {
       "source": "/locations/florida/ives-estates/:rest*",
-      "destination": "/locations/ives-estates",
-      "permanent": true
+      "destination": "/locations",
+      "statusCode": 301
     },
     {
       "source": "/locations/florida/:path*",
       "destination": "/locations",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/page/:page*",
@@ -213,7 +528,7 @@
     {
       "source": "/locations/florida",
       "destination": "/locations",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/services/teeth-whitening",
@@ -501,42 +816,6 @@
     {
       "source": "/preventive-dentistry",
       "destination": "/preventive-dentistry.html"
-    },
-    {
-      "source": "/locations/aventura",
-      "destination": "/aventura.html"
-    },
-    {
-      "source": "/locations/hallandale-beach",
-      "destination": "/hallandale-beach.html"
-    },
-    {
-      "source": "/locations/north-miami-beach",
-      "destination": "/north-miami-beach.html"
-    },
-    {
-      "source": "/locations/sunny-isles-beach",
-      "destination": "/sunny-isles-beach.html"
-    },
-    {
-      "source": "/locations/golden-beach",
-      "destination": "/golden-beach.html"
-    },
-    {
-      "source": "/locations/hollywood",
-      "destination": "/hollywood.html"
-    },
-    {
-      "source": "/locations/miami-gardens",
-      "destination": "/miami-gardens.html"
-    },
-    {
-      "source": "/locations/pembroke-park",
-      "destination": "/pembroke-park.html"
-    },
-    {
-      "source": "/locations/ives-estates",
-      "destination": "/ives-estates.html"
     }
   ],
   "headers": [
