@@ -79,7 +79,7 @@
   var chatIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>';
   root.innerHTML =
     '<div class="adc-tip" id="adcTip">👋 Have a question? Chat with us!<button type="button" aria-label="Dismiss">×</button></div>'
-    + '<button class="adc-fab" id="adcFab" aria-label="Open chat" aria-expanded="false">' + chatIcon + '<span class="adc-fab__t">Chat with us</span></button>'
+    + '<button class="adc-fab" id="adcFab" aria-label="Chat with us" aria-expanded="false">' + chatIcon + '<span class="adc-fab__t">Chat with us</span></button>'
     + '<div class="adc-panel" id="adcPanel" role="dialog" aria-label="Chat with Aventura Dental Center" aria-modal="false">'
     +   '<div class="adc-head"><div class="adc-head__av"><span class="adc-dot">' + chatIcon + '</span>'
     +     '<div><strong>Aventura Dental Center</strong><span>We’re here to help • replies fast</span></div></div>'
