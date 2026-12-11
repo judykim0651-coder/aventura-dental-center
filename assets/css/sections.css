@@ -2019,6 +2019,10 @@ a.contact-info-panel__value:hover {
   font-size: 0.95rem;
   line-height: 1.5;
 }
+.blog-post-prose table:focus-visible {
+  outline: 2px solid hsl(var(--primary));
+  outline-offset: 2px;
+}
 .blog-post-prose caption {
   padding-bottom: 8px;
   font-weight: 600;
