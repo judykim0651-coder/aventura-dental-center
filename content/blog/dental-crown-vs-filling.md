@@ -8,7 +8,7 @@ featuredImage: "https://zleague-public-prod.s3.us-east-2.amazonaws.com/article_i
 id: "item_x3g30cqt354t31ypwpexdf9mb0"
 ---
 
-Choosing between a dental crown vs filling depends on how much of the tooth is affected, how much healthy structure remains, and what kind of restoration can support it. A filling repairs a prepared area within a tooth, while a crown covers its visible portion. Neither option is automatically best for every cavity, crack, or older restoration; a dentist needs to examine the tooth and explain which choices may fit its condition.
+Choosing between a [dental crown](https://aventuradentalcenter.com/services/dental-crowns-bridges) vs filling depends on how much of the tooth is affected, how much healthy structure remains, and what kind of restoration can support it. A filling repairs a prepared area within a tooth, while a crown covers its visible portion. Neither option is automatically best for every cavity, crack, or older restoration; a dentist needs to examine the tooth and explain which choices may fit its condition.
 
 [Call to arrange a dental evaluation](tel:+13059332501)
 

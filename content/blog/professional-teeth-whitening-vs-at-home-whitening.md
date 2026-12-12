@@ -8,7 +8,7 @@ featuredImage: "https://zleague-public-prod.s3.us-east-2.amazonaws.com/article_i
 id: "item_9h91c818sn00bfjy99ws5xqg88"
 ---
 
-Whitening products are easy to find, but choosing one can raise plenty of questions. Will an at-home kit work as well as a dental treatment? How long might results take? Could whitening make sensitive teeth feel worse? Comparing professional teeth whitening vs at-home whitening can help you understand the differences in application, timing, supervision, and cost. In-office care gives you guidance during treatment, while store-bought strips and gels require careful use at home. Dentist-provided trays offer another option, with instructions tailored to your teeth. This guide explains what each method can and cannot do, so you can discuss realistic expectations with a dentist and make a more informed choice.
+Whitening products are easy to find, but choosing one can raise plenty of questions. Will an at-home kit work as well as a dental treatment? How long might results take? Could whitening make sensitive teeth feel worse? Comparing [professional teeth whitening](https://aventuradentalcenter.com/services/professional-teeth-whitening) vs at-home whitening can help you understand the differences in application, timing, supervision, and cost. In-office care gives you guidance during treatment, while store-bought strips and gels require careful use at home. Dentist-provided trays offer another option, with instructions tailored to your teeth. This guide explains what each method can and cannot do, so you can discuss realistic expectations with a dentist and make a more informed choice.
 
 ## Key Takeaways
 
