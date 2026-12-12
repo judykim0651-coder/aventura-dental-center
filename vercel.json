@@ -187,17 +187,17 @@
     },
     {
       "source": "/locations/aventura",
-      "destination": "/locations",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/locations/aventura.html",
-      "destination": "/locations",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/locations/florida/aventura",
-      "destination": "/locations",
+      "destination": "/",
       "statusCode": 301
     },
     {
@@ -302,12 +302,12 @@
     },
     {
       "source": "/aventura.html",
-      "destination": "/locations",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/aventura",
-      "destination": "/locations",
+      "destination": "/",
       "statusCode": 301
     },
     {
@@ -429,6 +429,101 @@
       "source": "/team/authors",
       "destination": "/team",
       "permanent": true
+    },
+    {
+      "source": "/locations/florida/:loc*/services/all-on-4-implants",
+      "destination": "/services/all-on-4-implants",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/:loc*/services/composite-fillings",
+      "destination": "/services/composite-fillings",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/:loc*/services/dental-bonding",
+      "destination": "/services/dental-bonding",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/:loc*/services/dental-checkup",
+      "destination": "/services/dental-checkup",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/:loc*/services/dental-cleaning-and-examinations",
+      "destination": "/services/dental-cleaning-examinations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/:loc*/services/dental-crowns-and-dental-bridges",
+      "destination": "/services/dental-crowns-bridges",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/:loc*/services/dental-implants",
+      "destination": "/services/dental-implants",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/:loc*/services/dental-veneers-and-dental-laminates",
+      "destination": "/services/dental-veneers-laminates",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/:loc*/services/dentures-and-partial-dentures",
+      "destination": "/services/dentures-partial-dentures",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/:loc*/services/emergency-dentist",
+      "destination": "/services/emergency-dentist",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/:loc*/services/full-mouth-reconstruction",
+      "destination": "/services/full-mouth-reconstruction",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/:loc*/services/invisalign-dentist",
+      "destination": "/services/invisalign-dentist",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/:loc*/services/invisalign-vs-traditional-braces",
+      "destination": "/services/invisalign-vs-braces",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/:loc*/services/professional-teeth-whitening",
+      "destination": "/services/professional-teeth-whitening",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/:loc*/services/root-canal-treatment",
+      "destination": "/services/root-canal-treatment",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/:loc*/services/smile-makeover",
+      "destination": "/services/smile-makeover",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/:loc*/services/tooth-extraction",
+      "destination": "/services/tooth-extraction",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/:loc*/services",
+      "destination": "/services",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/florida/aventura/aventura",
+      "destination": "/",
+      "statusCode": 301
     },
     {
       "source": "/locations/florida/aventura/:rest*",
