@@ -143,6 +143,13 @@ function markdownToHtml(markdown) {
   return html.join('\n');
 }
 
+// Tables scroll sideways on phones (sections.css), so keyboard users must be able
+// to focus them to scroll (WCAG 2.1.1). Applied to the rendered body because some
+// posts are stored as raw HTML rather than markdown tables.
+function focusableTables(html) {
+  return html.replace(/<table(?![^>]*\btabindex=)(\s[^>]*)?>/g, '<table tabindex="0"$1>');
+}
+
 function readPosts() {
   return fs.readdirSync(contentDir)
     .filter((name) => name.endsWith('.md'))
@@ -332,7 +339,7 @@ function renderNewPages(posts, cards) {
       .replace(/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitter:description" content="${escapeHtml(description)}">`)
       .replace(/<meta name="twitter:image" content="[^"]*">/, `<meta name="twitter:image" content="${escapeHtml(schemaImage(post))}">`)
       .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, postSchema(post, canonical, description));
-    const body = `<main id="main" tabindex="-1">\n    <section class="section section--blog-post blog-post-page-top" aria-labelledby="blog-post-heading">\n      <div class="container">\n        <div class="blog-post-layout scroll-animate">\n          <article class="blog-post-main">\n            <nav class="breadcrumb breadcrumb--light" aria-label="Breadcrumb"><a href="/">Home</a> &gt; <a href="/blog">Blog</a> &gt; ${escapeHtml(post.title)}</nav>\n            <h1 class="blog-post-title" id="blog-post-heading">${escapeHtml(post.title)}</h1>\n            <div class="blog-post-meta-row"><p>Published ${escapeHtml(post.date || '')} by <a href="/blog">${escapeHtml(post.author || 'Aventura Dental Center')}</a></p><a href="/blog" class="blog-post-category">${escapeHtml(post.tag || 'DentalTreatment')}</a></div>\n            <div class="blog-post-featured"><img src="${escapeHtml(image)}" alt="${escapeHtml(post.imageAlt || post.title)}" fetchpriority="high"></div>\n            <div class="blog-post-prose">${markdownToHtml(post.body)}</div>\n          </article>\n        </div>\n      </div>\n    </section>\n  </main>`;
+    const body = `<main id="main" tabindex="-1">\n    <section class="section section--blog-post blog-post-page-top" aria-labelledby="blog-post-heading">\n      <div class="container">\n        <div class="blog-post-layout scroll-animate">\n          <article class="blog-post-main">\n            <nav class="breadcrumb breadcrumb--light" aria-label="Breadcrumb"><a href="/">Home</a> &gt; <a href="/blog">Blog</a> &gt; ${escapeHtml(post.title)}</nav>\n            <h1 class="blog-post-title" id="blog-post-heading">${escapeHtml(post.title)}</h1>\n            <div class="blog-post-meta-row"><p>Published ${escapeHtml(post.date || '')} by <a href="/blog">${escapeHtml(post.author || 'Aventura Dental Center')}</a></p><a href="/blog" class="blog-post-category">${escapeHtml(post.tag || 'DentalTreatment')}</a></div>\n            <div class="blog-post-featured"><img src="${escapeHtml(image)}" alt="${escapeHtml(post.imageAlt || post.title)}" fetchpriority="high"></div>\n            <div class="blog-post-prose">${focusableTables(markdownToHtml(post.body))}</div>\n          </article>\n        </div>\n      </div>\n    </section>\n  </main>`;
     fs.writeFileSync(output, `${pageHead}${body}${tail}`);
   }
 }
