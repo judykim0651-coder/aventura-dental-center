@@ -58,7 +58,7 @@ Bonding may suit a small, localized change, while veneers can create a more unif
 
 Bonding uses composite resin that a dentist colors and shapes to blend with your natural teeth. It can work well for a small chip, a minor gap, or an uneven edge. The result depends on the resin shade, the tooth, and the dentist’s technique. Veneers are custom-made to fit each tooth, with their shape and color selected to suit your smile.
 
-Porcelain veneers generally resist stains better than composite resin. Bonding may discolor over time, particularly with frequent coffee, tea, red wine, or tobacco use. Both treatments benefit from daily brushing and flossing, along with regular dental visits. Your dentist can help you compare the materials and likely appearance for your specific concerns. This [overview of bonding and veneers](https://www.elmsleighhouse.co.uk/blog/composite-bonding-versus-veneers-key-differences) explains some of their key differences.
+[Porcelain veneers](https://aventuradentalcenter.com/services/dental-veneers-laminates) generally resist stains better than composite resin. Bonding may discolor over time, particularly with frequent coffee, tea, red wine, or tobacco use. Both treatments benefit from daily brushing and flossing, along with regular dental visits. Your dentist can help you compare the materials and likely appearance for your specific concerns. This [overview of bonding and veneers](https://www.elmsleighhouse.co.uk/blog/composite-bonding-versus-veneers-key-differences) explains some of their key differences.
 
 ### Procedure steps, appointment time, and number of visits
 

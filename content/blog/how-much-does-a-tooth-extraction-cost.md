@@ -8,7 +8,7 @@ featuredImage: "https://zleague-public-prod.s3.us-east-2.amazonaws.com/article_i
 id: "item_y5mk5y7nfd70bbyjfdz5w6417r"
 ---
 
-If you are asking, “how much does a tooth extraction cost,” the honest answer is that it depends on the tooth and the care your dentist recommends. An examination and review of your health history are needed for a patient-specific plan. Evaluation, procedure complexity, anesthesia, follow-up and possible tooth replacement can all affect the estimate. Aventura Dental Center does not publish a fixed extraction fee, so a general online figure should not be treated as your personal cost.
+If you are asking, “how much does a [tooth extraction](https://aventuradentalcenter.com/services/tooth-extraction) cost,” the honest answer is that it depends on the tooth and the care your dentist recommends. An examination and review of your health history are needed for a patient-specific plan. Evaluation, procedure complexity, anesthesia, follow-up and possible tooth replacement can all affect the estimate. Aventura Dental Center does not publish a fixed extraction fee, so a general online figure should not be treated as your personal cost.
 
 [Explore dental services and request an evaluation](https://aventuradentalcenter.com/services)
 

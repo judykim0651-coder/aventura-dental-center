@@ -8,7 +8,7 @@ featuredImage: "https://zleague-public-prod.s3.us-east-2.amazonaws.com/article_i
 id: "item_10bs1wtngn7tfe2vkvxdjyccmw"
 ---
 
-Full mouth dental implants may be one option for people who have lost many teeth or need extensive tooth replacement. The phrase can describe different treatment plans, so it is important to understand what is being replaced, what the implants support, and what an examination can determine before comparing options.
+[Full mouth dental implants](https://aventuradentalcenter.com/services/all-on-4-implants) may be one option for people who have lost many teeth or need extensive tooth replacement. The phrase can describe different treatment plans, so it is important to understand what is being replaced, what the implants support, and what an examination can determine before comparing options.
 
 [Request a dental implant evaluation](https://aventuradentalcenter.com/contact)
 

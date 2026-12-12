@@ -8,7 +8,7 @@ featuredImage: "https://zleague-public-prod.s3.us-east-2.amazonaws.com/article_i
 id: "item_4zhykcfrfx50n12dw31kt0b320"
 ---
 
-Choosing between teeth whitening vs veneers depends on what you want to change. Whitening lightens the color of natural teeth. Veneers cover the front surface of selected teeth to change color and, in some cases, visible shape or spacing. Neither option is right for every smile, and an examination can help clarify what is feasible.
+Choosing between teeth whitening vs [veneers](https://aventuradentalcenter.com/services/dental-veneers-laminates) depends on what you want to change. Whitening lightens the color of natural teeth. Veneers cover the front surface of selected teeth to change color and, in some cases, visible shape or spacing. Neither option is right for every smile, and an examination can help clarify what is feasible.
 
 [Explore cosmetic dental care](https://aventuradentalcenter.com/services)
 

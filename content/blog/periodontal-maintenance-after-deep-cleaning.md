@@ -18,7 +18,7 @@ A deep cleaning, also called scaling and root planing, removes plaque and harden
 
 At a maintenance visit, the dental team checks how the gums are responding, cleans areas as appropriate, and discusses any concerns or difficulties with home care. The purpose is to keep track of changes and help shape the next steps. The American Academy of Periodontology offers general information about periodontal health and care at [the American Academy of Periodontology](https://www.perio.org/); your own dentist or periodontist can explain what applies to your mouth.
 
-Gum disease can need ongoing attention even when a person feels well. Changes around the teeth are not always easy to assess at home. Professional review gives the clinician an opportunity to compare findings over time and discuss whether the current plan is working or needs adjustment.
+[Gum disease](https://aventuradentalcenter.com/services/gum-disease-treatment) can need ongoing attention even when a person feels well. Changes around the teeth are not always easy to assess at home. Professional review gives the clinician an opportunity to compare findings over time and discuss whether the current plan is working or needs adjustment.
 
 ## Why are maintenance visits recommended?
 

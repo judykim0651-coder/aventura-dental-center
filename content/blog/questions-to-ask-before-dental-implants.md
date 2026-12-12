@@ -8,7 +8,7 @@ featuredImage: "https://zleague-public-prod.s3.us-east-2.amazonaws.com/article_i
 id: "item_4f6wsc7hts5mx5mjcc8vp8gngw"
 ---
 
-Preparing questions to ask before dental implants can help you understand your options and make a thoughtful decision. An implant consultation is a chance to discuss your oral health, the steps a plan may involve, recovery, alternatives, and costs you need to verify. The right plan depends on an examination and your individual needs; a checklist cannot determine candidacy on its own.
+Preparing questions to ask before [dental implants](https://aventuradentalcenter.com/services/dental-implants) can help you understand your options and make a thoughtful decision. An implant consultation is a chance to discuss your oral health, the steps a plan may involve, recovery, alternatives, and costs you need to verify. The right plan depends on an examination and your individual needs; a checklist cannot determine candidacy on its own.
 
 [Call to ask about an implant consultation](tel:+13059332501)
 

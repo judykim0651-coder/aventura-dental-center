@@ -8,7 +8,7 @@ featuredImage: "https://zleague-public-prod.s3.us-east-2.amazonaws.com/article_i
 id: "item_f87dnn517n5wq69e6348t6sxer"
 ---
 
-Dry socket prevention after tooth extraction starts with protecting the blood clot that forms in the empty socket. The clot supports early healing, but prevention steps cannot guarantee that dry socket will not occur. Follow the directions from the dentist who performed the extraction, since the right plan can depend on the tooth, procedure, health history, and healing.
+Dry socket prevention after [tooth extraction](https://aventuradentalcenter.com/services/tooth-extraction) starts with protecting the blood clot that forms in the empty socket. The clot supports early healing, but prevention steps cannot guarantee that dry socket will not occur. Follow the directions from the dentist who performed the extraction, since the right plan can depend on the tooth, procedure, health history, and healing.
 
 [Call the dental office with an aftercare question](tel:+13059332501)
 

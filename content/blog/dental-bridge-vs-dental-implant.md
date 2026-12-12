@@ -9,7 +9,7 @@ imageAlt: "Dental bridge and dental implant options for replacing a missing toot
 id: "item_wnvpwf1cj522715n9sy4jw3gy0"
 ---
 
-When weighing a dental bridge vs dental implant, start with how each replacement is supported. A bridge connects a replacement tooth to neighboring teeth, while an implant is placed in the jaw to support a replacement. The right approach depends on the gap, nearby teeth, gums, bone, health history, and your priorities; a dentist must assess your situation before recommending treatment.
+When weighing a dental bridge vs [dental implant](https://aventuradentalcenter.com/services/dental-implants), start with how each replacement is supported. A bridge connects a replacement tooth to neighboring teeth, while an implant is placed in the jaw to support a replacement. The right approach depends on the gap, nearby teeth, gums, bone, health history, and your priorities; a dentist must assess your situation before recommending treatment.
 
 [Call to discuss a dental evaluation](tel:+13059332501)
 

@@ -72,7 +72,7 @@ Dentures that slip, rub, or leave sore spots may need an adjustment. Avoid trimm
 
 Brush twice a day with fluoride toothpaste and clean between your teeth daily with floss or another tool that works for you. If arthritis or limited hand movement makes brushing difficult, ask your dentist about an electric toothbrush, a larger handle, or other tools that may be easier to use. Small changes to your routine can make daily care more manageable.
 
-Many people have dental checkups about twice a year, though your dentist may recommend a different schedule based on your oral health and risk factors. At your visit, ask whether you need a cleaning, an oral cancer screening, or follow-up for a specific concern. Regular exams help your dentist track changes and recommend care when it’s needed. If a new symptom appears between appointments, call the office instead of waiting for your next checkup.
+Many people have [dental checkups](https://aventuradentalcenter.com/services/dental-checkup) about twice a year, though your dentist may recommend a different schedule based on your oral health and risk factors. At your visit, ask whether you need a cleaning, an oral cancer screening, or follow-up for a specific concern. Regular exams help your dentist track changes and recommend care when it’s needed. If a new symptom appears between appointments, call the office instead of waiting for your next checkup.
 
 ## What Should Seniors Expect at a First Dental Visit?
 
