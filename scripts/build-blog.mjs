@@ -236,9 +236,9 @@ function plainMarkdown(value = '') {
     .trim();
 }
 
-function faqEntries(markdown) {
+function faqEntries(markdown, headingPattern = /^##\s+frequently asked questions\s*$/i) {
   const lines = markdown.split(/\r?\n/);
-  const start = lines.findIndex((line) => /^##\s+frequently asked questions\s*$/i.test(line.trim()));
+  const start = lines.findIndex((line) => headingPattern.test(line.trim()));
   if (start < 0) return [];
   const entries = [];
   let current = null;
@@ -290,7 +290,9 @@ function postSchema(post, canonical, description) {
       ],
     },
   ];
-  const questions = faqEntries(post.body);
+  const questions = post.slug === 'invisalign-cost'
+    ? faqEntries(post.body, /^##\s+frequently asked questions about invisalign cost\s*$/i)
+    : faqEntries(post.body);
   if (questions.length) {
     graph.push({
       '@type': 'FAQPage',
