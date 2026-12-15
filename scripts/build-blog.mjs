@@ -262,6 +262,57 @@ function schemaImage(post) {
   return `${siteUrl}/img/${value || 'blog-hero.jpg'}`;
 }
 
+function invisalignCostFaqSchema() {
+  return `<script type="application/ld+json">${JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    name: 'Frequently asked questions about Invisalign cost',
+    url: `${siteUrl}/blog/invisalign-cost`,
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: 'Can I know my Invisalign cost from a photo?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'A photo may help start a conversation, but it cannot replace an examination and the records needed for treatment planning. A personal estimate depends on your alignment goals, oral health, projected plan, follow-up, and retention details.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Does a longer treatment plan always cost more?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Not necessarily in a way that can be predicted without reviewing the proposed plan. Treatment length, number of stages, complexity, follow-up, refinements, and included services can all matter. Ask the practice to explain how the estimate is built rather than assuming a simple month-by-month formula.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Will dental insurance pay for Invisalign?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'That depends on your policy. Some plans may provide an orthodontic benefit with limits or exclusions, and some may not cover clear aligners. Confirm the details with your insurer and ask whether a pre-treatment estimate is available before relying on a coverage assumption.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Are retainers included in the estimate?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Inclusion varies by practice and treatment arrangement. Ask whether the proposed estimate includes the first retainers, follow-up instructions, and any replacement policy. Your clinician can explain what retention approach is appropriate for your plan.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'What should I do next if I am comparing prices?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Compare the scope of each plan, not only its headline price. Ask what records, aligners, visits, refinements, retainers, and payment terms are included. An evaluation at Aventura Dental Center can help determine whether clear aligners fit your goals and provide an individualized estimate.',
+        },
+      },
+    ],
+  })}</script>`;
+}
+
 function postSchema(post, canonical, description) {
   const image = schemaImage(post);
   const graph = [
@@ -290,9 +341,7 @@ function postSchema(post, canonical, description) {
       ],
     },
   ];
-  const questions = post.slug === 'invisalign-cost'
-    ? faqEntries(post.body, /^##\s+frequently asked questions about invisalign cost\s*$/i)
-    : faqEntries(post.body);
+  const questions = post.slug === 'invisalign-cost' ? [] : faqEntries(post.body);
   if (questions.length) {
     graph.push({
       '@type': 'FAQPage',
@@ -334,8 +383,11 @@ function renderNewPages(posts, cards) {
       .replace(/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitter:description" content="${escapeHtml(description)}">`)
       .replace(/<meta name="twitter:image" content="[^"]*">/, `<meta name="twitter:image" content="${escapeHtml(schemaImage(post))}">`)
       .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, postSchema(post, canonical, description));
+    const scopedHead = post.slug === 'invisalign-cost'
+      ? pageHead.replace('</head>', `${invisalignCostFaqSchema()}\n</head>`)
+      : pageHead;
     const body = `<main id="main" tabindex="-1">\n    <section class="section section--blog-post blog-post-page-top" aria-labelledby="blog-post-heading">\n      <div class="container">\n        <div class="blog-post-layout scroll-animate">\n          <article class="blog-post-main">\n            <nav class="breadcrumb breadcrumb--light" aria-label="Breadcrumb"><a href="/">Home</a> &gt; <a href="/blog">Blog</a> &gt; ${escapeHtml(post.title)}</nav>\n            <h1 class="blog-post-title" id="blog-post-heading">${escapeHtml(post.title)}</h1>\n            <div class="blog-post-meta-row"><p>Published ${escapeHtml(post.date || '')} by <a href="/blog">${escapeHtml(post.author || 'Aventura Dental Center')}</a></p><a href="/blog" class="blog-post-category">${escapeHtml(post.tag || 'DentalTreatment')}</a></div>\n            <div class="blog-post-featured"><img src="${escapeHtml(image)}" alt="${escapeHtml(post.imageAlt || post.title)}" fetchpriority="high"></div>\n            <div class="blog-post-prose">${markdownToHtml(post.body)}</div>\n          </article>\n        </div>\n      </div>\n    </section>\n  </main>`;
-    fs.writeFileSync(output, `${pageHead}${body}${tail}`);
+    fs.writeFileSync(output, `${scopedHead}${body}${tail}`);
   }
 }
 
