@@ -4,7 +4,7 @@ date: "2026-12-16"
 title: "Dental filling cost factors: What Patients Should Know"
 readTime: 12
 description: "Learn what shapes a dental filling estimate, from tooth condition and material to insurance benefits, and what to ask after an exam in Aventura."
-featuredImage: "https://zleague-public-prod.s3.us-east-2.amazonaws.com/article_images/9d7ec1e1-7adf-47e1-a665-8721fdf726a1/dental-filling-cost-factors-what-patients-should-know-996665.webp"
+featuredImage: "dental-filling-cost-factors.webp"
 id: "item_x94pk1n6j15cs9qpe3taga86bg"
 ---
 
