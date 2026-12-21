@@ -172,7 +172,7 @@ For professional whitening, ask what the fee includes and whether follow-up visi
 
 ### Discuss whitening options with a dentist in Aventura or nearby communities
 
-If you live in Aventura, Hallandale Beach, North Miami Beach, Sunny Isles Beach, Golden Beach, Downtown Hollywood, or Aventura Lakes, a local dentist can help you compare whitening options in person. Share any products you’re considering, past treatments, and sensitivity concerns so the conversation can focus on your dental health and goals.
+If you live in Aventura, [Hallandale Beach](/locations/hallandale-beach), [North Miami Beach](/locations/north-miami-beach), [Sunny Isles Beach](/locations/sunny-isles-beach), [Golden Beach](/locations/golden-beach), [Downtown Hollywood](/locations/hollywood), or Aventura Lakes, a local dentist can help you compare whitening options in person. Share any products you’re considering, past treatments, and sensitivity concerns so the conversation can focus on your dental health and goals.
 
 Aventura Dental Center has served the community for decades and provides [comprehensive dental care](https://aventuradentalcenter.com/services). Contact the practice to ask whether whitening is available and which options may be suitable for you. A dentist can explain what results to expect, review any risks or costs, and help determine whether you should address another dental concern before whitening.
 

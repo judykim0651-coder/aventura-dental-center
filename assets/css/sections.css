@@ -2197,6 +2197,13 @@ a.contact-info-panel__value:hover {
 .service-area-communities { padding-top: 0; }
 .service-area-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px 32px; margin-top: 24px; padding-left: 24px; }
 .service-area-list li { scroll-margin-top: 140px; }
+.service-area-list a {
+  color: hsl(var(--primary-hover));
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.service-area-list a:hover { text-decoration-thickness: 2px; }
 @media (min-width: 640px) { .service-area-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1024px) {
   .service-area-office__layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; }

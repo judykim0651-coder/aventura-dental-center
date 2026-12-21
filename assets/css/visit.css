@@ -1,0 +1,95 @@
+/* Travel guides use the same office, typography and navigation as the hub. */
+.visit .breadcrumb {
+  color: hsl(var(--text));
+  margin-bottom: 24px;
+}
+.visit .breadcrumb a,
+.visit-copy p a,
+.visit-route {
+  color: hsl(var(--primary-hover));
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.visit a:focus-visible, .visit summary:focus-visible {
+  outline: 3px solid hsl(var(--primary-hover));
+  outline-offset: 4px;
+}
+.visit-grid,
+.visit-questions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 28px;
+}
+.visit-grid { align-items: center; }
+.visit-photo {
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  border-radius: var(--radius-2xl);
+  object-fit: cover;
+}
+.visit h1, .visit h2 { margin: 0; text-wrap: balance; }
+.visit h3 { margin-top: 24px; font-size: 1.125rem; }
+.visit-copy p {
+  max-width: 64ch;
+  margin-top: 16px;
+  line-height: 1.7;
+}
+.visit-copy h3 + p { margin-top: 6px; }
+.visit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+  margin-top: 24px;
+}
+.visit-actions a { text-align: center; }
+.visit-route { padding: 10px 0; }
+.visit .contact-map,
+.visit .contact-map iframe {
+  display: block;
+  min-height: 300px;
+}
+.visit-questions { padding-bottom: 40px; }
+.visit-questions details { border-bottom: 1px solid hsl(var(--border)); }
+.visit-questions summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 0;
+  color: hsl(var(--primary-hover));
+  font-weight: 500;
+  font-size: 1.0625rem;
+  line-height: 1.45;
+  list-style: none;
+  cursor: pointer;
+}
+.visit-questions summary::-webkit-details-marker { display: none; }
+.visit-questions summary::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  margin-right: 6px;
+  flex-shrink: 0;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+.visit-questions details[open] summary::after { transform: rotate(225deg); }
+.visit-questions p { padding-bottom: 22px; max-width: 64ch; }
+@media (max-width: 1023px) {
+  .visit .page-top-clearance { padding-top: 152px; }
+}
+@media (max-width: 560px) {
+  .visit-actions a { width: 100%; }
+  .visit h2 { font-size: 1.5625rem; }
+}
+@media (min-width: 960px) {
+  .visit-grid, .visit-questions { gap: clamp(40px, 5vw, 72px); }
+  .visit-grid { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
+  .visit-questions { grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr); }
+  .visit-questions h2 { padding-top: 18px; }
+  .visit .contact-map { align-self: stretch; min-height: 400px; }
+  .visit .contact-map iframe { min-height: 400px; }
+}

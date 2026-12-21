@@ -88,7 +88,7 @@ Sibling guides on this site already cover narrower questions. Combined-plan tota
 
 ## How Aventura Dental Center builds a cosmetic estimate
 
-The office is at 18171 Biscayne Blvd in Aventura, Florida. Patients also come from nearby communities, including Hallandale Beach, North Miami Beach, Sunny Isles Beach, and Golden Beach. There is one location. A community name on the site is a place people travel from, not a second office.
+The office is at 18171 Biscayne Blvd in Aventura, Florida. Patients also come from nearby communities, including [Hallandale Beach](/locations/hallandale-beach), [North Miami Beach](/locations/north-miami-beach), [Sunny Isles Beach](/locations/sunny-isles-beach), and [Golden Beach](/locations/golden-beach). There is one location. A community name on the site is a place people travel from, not a second office.
 
 At a cosmetic visit, the team asks what you want to change, reviews health history, and examines teeth and gums. Imaging is taken when it is needed, not as a promise at every appointment. Dr. Bistritz then walks through options that fit the findings, your comfort, and a realistic timeline. The site describes that consult as the way to choose among veneers, whitening, bonding, a smile makeover, or Invisalign.
 
