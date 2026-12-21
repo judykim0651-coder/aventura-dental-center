@@ -6,27 +6,7 @@
   "outputDirectory": ".",
   "redirects": [
     {
-      "source": "/locations/hallandale-beach",
-      "destination": "/locations",
-      "statusCode": 301
-    },
-    {
-      "source": "/locations/hallandale-beach.html",
-      "destination": "/locations",
-      "statusCode": 301
-    },
-    {
       "source": "/locations/florida/hallandale-beach",
-      "destination": "/locations",
-      "statusCode": 301
-    },
-    {
-      "source": "/locations/north-miami-beach",
-      "destination": "/locations",
-      "statusCode": 301
-    },
-    {
-      "source": "/locations/north-miami-beach.html",
       "destination": "/locations",
       "statusCode": 301
     },
@@ -36,42 +16,12 @@
       "statusCode": 301
     },
     {
-      "source": "/locations/golden-beach",
-      "destination": "/locations",
-      "statusCode": 301
-    },
-    {
-      "source": "/locations/golden-beach.html",
-      "destination": "/locations",
-      "statusCode": 301
-    },
-    {
       "source": "/locations/florida/golden-beach",
       "destination": "/locations",
       "statusCode": 301
     },
     {
-      "source": "/locations/sunny-isles-beach",
-      "destination": "/locations",
-      "statusCode": 301
-    },
-    {
-      "source": "/locations/sunny-isles-beach.html",
-      "destination": "/locations",
-      "statusCode": 301
-    },
-    {
       "source": "/locations/florida/sunny-isles-beach",
-      "destination": "/locations",
-      "statusCode": 301
-    },
-    {
-      "source": "/locations/hollywood",
-      "destination": "/locations",
-      "statusCode": 301
-    },
-    {
-      "source": "/locations/hollywood.html",
       "destination": "/locations",
       "statusCode": 301
     },
@@ -852,6 +802,26 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/locations/golden-beach",
+      "destination": "/locations/golden-beach.html"
+    },
+    {
+      "source": "/locations/hallandale-beach",
+      "destination": "/locations/hallandale-beach.html"
+    },
+    {
+      "source": "/locations/hollywood",
+      "destination": "/locations/hollywood.html"
+    },
+    {
+      "source": "/locations/north-miami-beach",
+      "destination": "/locations/north-miami-beach.html"
+    },
+    {
+      "source": "/locations/sunny-isles-beach",
+      "destination": "/locations/sunny-isles-beach.html"
+    },
     {
       "source": "/services/:slug",
       "destination": "/SERVICES/:slug.html"
