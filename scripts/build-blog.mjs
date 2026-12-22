@@ -341,7 +341,10 @@ function postSchema(post, canonical, description) {
       ],
     },
   ];
-  const questions = post.slug === 'invisalign-cost' ? [] : faqEntries(post.body);
+  const questions = post.slug === 'invisalign-cost' ? [] : faqEntries(post.body,
+    post.slug === 'what-is-gum-disease'
+      ? /^##\s+frequently asked questions about gum disease\s*$/i
+      : /^##\s+frequently asked questions\s*$/i);
   if (questions.length) {
     graph.push({
       '@type': 'FAQPage',
