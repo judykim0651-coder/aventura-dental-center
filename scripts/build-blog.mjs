@@ -236,14 +236,15 @@ function plainMarkdown(value = '') {
     .trim();
 }
 
-function faqEntries(markdown, headingPattern = /^##\s+frequently asked questions\s*$/i) {
+function faqEntries(markdown, headingPattern = /^##\s+frequently asked questions\s*$/i,
+  questionPattern = /^###\s+(.+)$/) {
   const lines = markdown.split(/\r?\n/);
   const start = lines.findIndex((line) => headingPattern.test(line.trim()));
   if (start < 0) return [];
   const entries = [];
   let current = null;
   for (const line of lines.slice(start + 1)) {
-    const heading = line.match(/^###\s+(.+)$/);
+    const heading = line.match(questionPattern);
     if (heading) {
       if (current?.answer.length) entries.push(current);
       current = { question: plainMarkdown(heading[1]), answer: [] };
@@ -344,7 +345,10 @@ function postSchema(post, canonical, description) {
   const questions = post.slug === 'invisalign-cost' ? [] : faqEntries(post.body,
     post.slug === 'what-is-gum-disease'
       ? /^##\s+frequently asked questions about gum disease\s*$/i
-      : /^##\s+frequently asked questions\s*$/i);
+      : /^##\s+frequently asked questions\s*$/i,
+    post.slug === 'professional-teeth-whitening-vs-at-home-whitening'
+      ? /^\*\*(.+)\*\*\\?$/
+      : /^###\s+(.+)$/);
   if (questions.length) {
     graph.push({
       '@type': 'FAQPage',
