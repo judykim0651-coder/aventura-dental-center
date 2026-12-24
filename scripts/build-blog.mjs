@@ -358,6 +358,48 @@ function postSchema(post, canonical, description) {
   return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })}</script>`;
 }
 
+function wisdomTeethRemovalHowToSchema() {
+  return `<script type="application/ld+json">${JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'HowTo',
+    '@id': 'https://aventuradentalcenter.com/blog/how-long-does-wisdom-teeth-removal-take#howto',
+    name: 'How Long Does Wisdom Teeth Removal Take?',
+    description: 'How long does wisdom teeth removal take? There is no single appointment length that fits every patient.',
+    step: [
+      {
+        '@type': 'HowToStep',
+        name: 'History and conversation',
+        text: 'The dental professional asks about your concern, relevant health history, and what you hope to understand or address.',
+      },
+      {
+        '@type': 'HowToStep',
+        name: 'Examination',
+        text: 'The clinician looks at the area and considers how the tooth relates to nearby teeth and tissues.',
+      },
+      {
+        '@type': 'HowToStep',
+        name: 'Imaging review',
+        text: 'Existing images may be considered, or imaging may be recommended if it would help assess the tooth. X-rays depend on need; they are not automatically part of every dental visit.',
+      },
+      {
+        '@type': 'HowToStep',
+        name: 'Planning and preparation',
+        text: 'The planned approach is explained, and the team prepares for the procedure if removal is scheduled and appropriate.',
+      },
+      {
+        '@type': 'HowToStep',
+        name: 'Removal',
+        text: 'The time varies with access, tooth position, and the steps needed to remove it.',
+      },
+      {
+        '@type': 'HowToStep',
+        name: 'Instructions and questions',
+        text: 'Before leaving, you should have an opportunity to review the care instructions relevant to your treatment plan.',
+      },
+    ],
+  })}</script>`;
+}
+
 function renderNewPages(posts, cards) {
   const templatePath = path.join(legacyBlogDir, 'dental-implants-guide.html');
   const template = fs.readFileSync(templatePath, 'utf8');
@@ -386,9 +428,11 @@ function renderNewPages(posts, cards) {
       .replace(/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitter:description" content="${escapeHtml(description)}">`)
       .replace(/<meta name="twitter:image" content="[^"]*">/, `<meta name="twitter:image" content="${escapeHtml(schemaImage(post))}">`)
       .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, postSchema(post, canonical, description));
-    const scopedHead = post.slug === 'invisalign-cost'
-      ? pageHead.replace('</head>', `${invisalignCostFaqSchema()}\n</head>`)
-      : pageHead;
+    const scopedHead = post.slug === 'how-long-does-wisdom-teeth-removal-take'
+      ? pageHead.replace('</head>', `${wisdomTeethRemovalHowToSchema()}\n</head>`)
+      : post.slug === 'invisalign-cost'
+        ? pageHead.replace('</head>', `${invisalignCostFaqSchema()}\n</head>`)
+        : pageHead;
     const body = `<main id="main" tabindex="-1">\n    <section class="section section--blog-post blog-post-page-top" aria-labelledby="blog-post-heading">\n      <div class="container">\n        <div class="blog-post-layout scroll-animate">\n          <article class="blog-post-main">\n            <nav class="breadcrumb breadcrumb--light" aria-label="Breadcrumb"><a href="/">Home</a> &gt; <a href="/blog">Blog</a> &gt; ${escapeHtml(post.title)}</nav>\n            <h1 class="blog-post-title" id="blog-post-heading">${escapeHtml(post.title)}</h1>\n            <div class="blog-post-meta-row"><p>Published ${escapeHtml(post.date || '')} by <a href="/blog">${escapeHtml(post.author || 'Aventura Dental Center')}</a></p><a href="/blog" class="blog-post-category">${escapeHtml(post.tag || 'DentalTreatment')}</a></div>\n            <div class="blog-post-featured"><img src="${escapeHtml(image)}" alt="${escapeHtml(post.imageAlt || post.title)}" fetchpriority="high"></div>\n            <div class="blog-post-prose">${markdownToHtml(post.body)}</div>\n          </article>\n        </div>\n      </div>\n    </section>\n  </main>`;
     fs.writeFileSync(output, `${scopedHead}${body}${tail}`);
   }
