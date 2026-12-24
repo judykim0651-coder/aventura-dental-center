@@ -2,8 +2,9 @@
 url: "/blog/dentist-in-aventura-wisdom-tooth-extraction"
 date: "2026-11-23"
 title: "Dentist in Aventura: Choosing a Wisdom Tooth Extraction Visit"
+metaTitle: "Wisdom Teeth Removal in Aventura: Visit Guide"
 readTime: 13
-description: "Learn what to expect from a wisdom tooth evaluation in Aventura, including symptoms, imaging, removal options, recovery questions, and how to prepare."
+description: "Learn what to expect during a wisdom teeth removal evaluation in Aventura, including imaging, removal options, recovery questions, and preparation."
 featuredImage: "https://zleague-public-prod.s3.us-east-2.amazonaws.com/article_images/9d7ec1e1-7adf-47e1-a665-8721fdf726a1/dentist-in-aventura-choosing-a-wisdom-tooth-extraction-visit-630757.webp"
 id: "item_qx1r4jyw0n7db2ejred42s79wr"
 ---

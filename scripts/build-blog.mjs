@@ -415,7 +415,7 @@ function renderNewPages(posts, cards) {
     const image = heroSrc(post, '../img/');
     const canonical = `${siteUrl}/blog/${post.slug}`;
     const description = post.description || post.excerpt || post.title;
-    const socialTitle = `${post.title} | Aventura Dental Center`;
+    const socialTitle = post.metaTitle || `${post.title} | Aventura Dental Center`;
     const pageHead = head
       .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(socialTitle)}</title>`)
       .replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${escapeHtml(description)}">`)
