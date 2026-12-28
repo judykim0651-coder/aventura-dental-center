@@ -277,6 +277,16 @@
     {"source": "/aventura-fl/office-roles-who-am-i-talking-to", "destination": "/team", "statusCode": 301},
     {"source": "/aventura-fl/office-roles-who-am-i-talking-to/", "destination": "/team", "statusCode": 301},
     {
+      "source": "/blog/bridge-work-cost",
+      "destination": "/blog/dental-bridge-cost",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/bridge-work-cost/",
+      "destination": "/blog/dental-bridge-cost",
+      "statusCode": 301
+    },
+    {
       "source": "/:slug(.*)/",
       "destination": "/:slug",
       "statusCode": 308
