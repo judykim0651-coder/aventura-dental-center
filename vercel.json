@@ -1,10 +1,54 @@
 {
   "cleanUrls": false,
-  "trailingSlash": false,
   "buildCommand": "node scripts/build-blog.mjs",
   "outputDirectory": ".",
   "outputDirectory": ".",
   "redirects": [
+    {
+      "source": "/aventura-fl/dentures-and-partial-dentures",
+      "destination": "/services/dentures-partial-dentures",
+      "statusCode": 301
+    },
+    {
+      "source": "/aventura-fl/dentures-and-partial-dentures/",
+      "destination": "/services/dentures-partial-dentures",
+      "statusCode": 301
+    },
+    {
+      "source": "/aventura-fl/family-dentistry",
+      "destination": "/family-dentistry",
+      "statusCode": 301
+    },
+    {
+      "source": "/aventura-fl/family-dentistry/",
+      "destination": "/family-dentistry",
+      "statusCode": 301
+    },
+    {
+      "source": "/aventura-fl/dental-cosmetics",
+      "destination": "/cosmetic-dentistry",
+      "statusCode": 301
+    },
+    {
+      "source": "/aventura-fl/dental-cosmetics/",
+      "destination": "/cosmetic-dentistry",
+      "statusCode": 301
+    },
+    {
+      "source": "/aventura-fl/dental-implants",
+      "destination": "/services/dental-implants",
+      "statusCode": 301
+    },
+    {
+      "source": "/aventura-fl/dental-implants/",
+      "destination": "/services/dental-implants",
+      "statusCode": 301
+    },
+    {
+      "source": "/:slug(.*)/",
+      "destination": "/:slug",
+      "statusCode": 308
+    },
     {
       "source": "/locations/florida/hallandale-beach",
       "destination": "/locations",
