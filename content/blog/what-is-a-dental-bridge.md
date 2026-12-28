@@ -81,7 +81,7 @@ Start with what you need the replacement to do and which teeth you hope to prese
 
 A bridge estimate is personal to the treatment plan. The number of replacement teeth, the chosen supports, the restoration design, material, and any treatment needed before placement can all change what is included. A quote for a bridge may not cover the same steps as a quote for an implant or partial denture. Ask for a written explanation of the planned work and which visits, temporary restorations, and follow-up steps are included.
 
-Insurance benefits also depend on your plan and the proposed care. Before making a financial decision, ask what can be submitted for a benefits estimate and what costs you may be responsible for. If you are comparing proposals, compare the treatment steps and support teeth rather than looking at a single total in isolation. Our existing [dental bridge guidance](https://aventuradentalcenter.com/blog/bridge-work-cost) has more questions to use when reviewing an estimate. An examination is still needed before a practice-specific plan or cost can be discussed.
+Insurance benefits also depend on your plan and the proposed care. Before making a financial decision, ask what can be submitted for a benefits estimate and what costs you may be responsible for. If you are comparing proposals, compare the treatment steps and support teeth rather than looking at a single total in isolation. Use these [questions about dental bridge cost](https://aventuradentalcenter.com/blog/dental-bridge-cost) to check what each estimate covers. An examination is still needed before a practice-specific plan or cost can be discussed.
 
 ## What questions should you bring to your visit?
 
