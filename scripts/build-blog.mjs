@@ -453,6 +453,43 @@ function wisdomTeethRemovalHowToSchema() {
   })}</script>`;
 }
 
+function wisdomTeethRemovalRecoveryHowToSchema() {
+  return `<script type="application/ld+json">${JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'HowTo',
+    '@id': 'https://aventuradentalcenter.com/blog/wisdom-teeth-removal-recovery#howto',
+    name: 'Wisdom Teeth Removal Recovery: General Aftercare Steps',
+    description: 'General steps for protecting the extraction site, following aftercare instructions, monitoring warning signs, and deciding when to contact a dental professional after wisdom teeth removal. Follow the instructions from your own dentist or oral surgeon.',
+    step: [
+      {
+        '@type': 'HowToStep',
+        name: 'Protect the clot and extraction site',
+        text: 'Use gauze only as directed by your dental professional. Do not probe the socket. Avoid forceful rinsing or spitting for the period specified in your aftercare directions. Ask your clinician when to resume brushing near the extraction site and before using a straw, smoking, vaping, or returning to habits that create suction.',
+      },
+      {
+        '@type': 'HowToStep',
+        name: 'Choose food and fluids according to your instructions',
+        text: 'Choose foods that are easy to manage without chewing hard near the extraction area. Soft options may include yogurt, scrambled eggs, cooled oatmeal, or smooth soup that is not hot. Take small bites, chew away from the area if comfortable and consistent with your instructions, avoid very hard, crunchy, sticky, or lodging foods until your clinician says they are appropriate, and drink fluids as allowed by your care instructions.',
+      },
+      {
+        '@type': 'HowToStep',
+        name: 'Follow care instructions and manage comfort',
+        text: 'Use medication, gauze, or a rinse only as instructed. Do not add a medicine, rinse, or home remedy without checking. Follow directions about medication, cold packs or other comfort measures, rest, and returning to work, school, exercise, or other activities. Ask a clinician or pharmacist what to do if a dose is missed or pain is not controlled as expected.',
+      },
+      {
+        '@type': 'HowToStep',
+        name: 'Watch for changes and contact a dental office',
+        text: 'Contact the dental office that performed the procedure if you are worried, symptoms worsen, or you have questions about bleeding, pain, swelling, medication, or the site. Call promptly for bleeding that does not settle as instructed, increasing or severe pain, worsening swelling, fever, or a bad taste or discharge. If you have trouble breathing or swallowing, or another severe or rapidly worsening problem, seek emergency medical care.',
+      },
+      {
+        '@type': 'HowToStep',
+        name: 'Keep instructions organized and prepare questions',
+        text: 'Keep written instructions nearby and make a simple checklist of only the actions your clinician asked you to take. Note when a concern began and whether it is improving, unchanged, or worsening if safe and practical. Before calling, be ready to describe the treated tooth or side, procedure date, symptoms, medicines taken, and follow-up plan. Ask the dental team to clarify conflicting or unclear instructions.',
+      },
+    ],
+  })}</script>`;
+}
+
 function renderNewPages(posts, cards) {
   const templatePath = path.join(legacyBlogDir, 'dental-implants-guide.html');
   const template = fs.readFileSync(templatePath, 'utf8');
@@ -481,8 +518,10 @@ function renderNewPages(posts, cards) {
       .replace(/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitter:description" content="${escapeHtml(description)}">`)
       .replace(/<meta name="twitter:image" content="[^"]*">/, `<meta name="twitter:image" content="${escapeHtml(schemaImage(post))}">`)
       .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, postSchema(post, canonical, description));
-    const scopedHead = post.slug === 'how-long-does-wisdom-teeth-removal-take'
-      ? pageHead.replace('</head>', `${wisdomTeethRemovalHowToSchema()}\n</head>`)
+    const scopedHead = post.slug === 'wisdom-teeth-removal-recovery'
+      ? pageHead.replace('</head>', `${wisdomTeethRemovalRecoveryHowToSchema()}\n</head>`)
+      : post.slug === 'how-long-does-wisdom-teeth-removal-take'
+        ? pageHead.replace('</head>', `${wisdomTeethRemovalHowToSchema()}\n</head>`)
       : post.slug === 'invisalign-cost'
         ? pageHead.replace('</head>', `${invisalignCostFaqSchema()}\n</head>`)
         : post.slug === 'how-much-does-a-tooth-extraction-cost'
