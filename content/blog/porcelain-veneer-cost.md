@@ -20,7 +20,7 @@ A porcelain veneer is a thin, custom-made shell placed over the visible front su
 
 Ask whether the figure you receive is a per-tooth fee, a total for the proposed teeth, or an early planning range. Those figures answer different questions. A per-tooth figure helps you see the unit cost, but it may not tell you whether diagnostic work, temporary coverings, laboratory work, or follow-up visits are included. A total is more useful when it identifies each component and any work that would be billed separately.
 
-It also helps to separate the cost of the veneers from any other care your teeth need. If a tooth needs treatment for decay or gum concerns, that finding may affect both the plan and the estimate. No amount quoted without examining your mouth can establish which work is appropriate for you. See the practice's [porcelain veneer care](https://aventuradentalcenter.com/services/dental-veneers-laminates) information for the cosmetic service itself; the questions below focus on understanding an individualized estimate.
+It also helps to separate the cost of the veneers from any other care your teeth need. If a tooth needs treatment for decay or gum concerns, that finding may affect both the plan and the estimate. No amount quoted without examining your mouth can establish which work is appropriate for you. See the practice's [porcelain veneer care](https://aventuradentalcenter.com/blog/how-much-do-dental-veneers-cost) guide for more on the treatment itself; the questions below focus on understanding an individualized estimate.
 
 ## Why can the number of teeth change the total?
 
