@@ -535,10 +535,19 @@ function renderNewPages(posts, cards) {
     const image = heroSrc(post, '../img/');
     const canonical = `${siteUrl}/blog/${post.slug}`;
     const description = post.description || post.excerpt || post.title;
-    const socialTitle = post.metaTitle || `${post.title} | Aventura Dental Center`;
+    // Search-result metadata can be scoped to the <title> and description
+    // tags without changing the social cards or structured-data summary.
+    // Keep the older metaTitle behavior for posts that do not opt into the
+    // search-only fields.
+    const searchOnlyMetadata = post.searchTitle || post.searchDescription;
+    const socialTitle = searchOnlyMetadata
+      ? `${post.title} | Aventura Dental Center`
+      : (post.metaTitle || `${post.title} | Aventura Dental Center`);
+    const searchTitle = post.searchTitle || socialTitle;
+    const searchDescription = post.searchDescription || description;
     const pageHead = head
-      .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(socialTitle)}</title>`)
-      .replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${escapeHtml(description)}">`)
+      .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(searchTitle)}</title>`)
+      .replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${escapeHtml(searchDescription)}">`)
       .replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${canonical}">`)
       .replace(/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${escapeHtml(socialTitle)}">`)
       .replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${escapeHtml(description)}">`)
