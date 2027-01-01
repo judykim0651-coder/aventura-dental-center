@@ -2,8 +2,10 @@
 url: "/blog/wisdom-teeth-removal-recovery"
 date: "2026-12-04"
 title: "Wisdom Teeth Removal Recovery: A Practical Guide"
+searchTitle: "Wisdom Teeth Removal Recovery: Aventura Guide"
 readTime: 12
 description: "Learn what to expect after wisdom teeth removal, how to protect the healing area, what to eat, and when to contact a dental professional."
+searchDescription: "Learn what to expect after wisdom teeth removal, how to protect the healing area, warning signs to discuss, and when to contact an Aventura dentist."
 featuredImage: "https://zleague-public-prod.s3.us-east-2.amazonaws.com/article_images/9d7ec1e1-7adf-47e1-a665-8721fdf726a1/wisdom-teeth-removal-recovery-a-practical-guide-759653.webp"
 id: "item_x2xbam7rkn7abbh35bx8spmjvw"
 ---
