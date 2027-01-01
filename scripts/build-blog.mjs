@@ -490,6 +490,36 @@ function wisdomTeethRemovalRecoveryHowToSchema() {
   })}</script>`;
 }
 
+function cosmeticDentistryCostHowToSchema() {
+  return `<script type="application/ld+json">${JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'HowTo',
+    name: 'How Much Does Cosmetic Dentistry Cost?',
+    step: [
+      {
+        '@type': 'HowToStep',
+        name: 'Start with the concern, not a procedure name.',
+        text: 'Start with the concern, not a procedure name. A stain, a small chip, a worn edge, a gap, and crowded teeth are not the same request. The dentist matches the request to a service only after looking at the tooth.',
+      },
+      {
+        '@type': 'HowToStep',
+        name: 'Bring a photo of the change you have in mind, and point to the teeth you actually want addressed.',
+        text: 'Bring a photo of the change you have in mind, and point to the teeth you actually want addressed. That keeps the estimate tied to a real set of teeth instead of a full-smile assumption.',
+      },
+      {
+        '@type': 'HowToStep',
+        name: 'Dr. Bistritz then walks through options that fit the findings, your comfort, and a realistic timeline.',
+        text: 'At a cosmetic visit, the team asks what you want to change, reviews health history, and examines teeth and gums. Imaging is taken when it is needed, not as a promise at every appointment. Dr. Bistritz then walks through options that fit the findings, your comfort, and a realistic timeline.',
+      },
+      {
+        '@type': 'HowToStep',
+        name: 'Ask for the teeth involved, the material, the visits, any prep or restorative steps, and what maintenance is expected afterward.',
+        text: 'A useful quote is a written list, not a single round number. Ask for the teeth involved, the material, the visits, any prep or restorative steps, and what maintenance is expected afterward. Also ask what is not included, such as a nightguard if you clench, or a replacement if a veneer chips years later.',
+      },
+    ],
+  })}</script>`;
+}
+
 function renderNewPages(posts, cards) {
   const templatePath = path.join(legacyBlogDir, 'dental-implants-guide.html');
   const template = fs.readFileSync(templatePath, 'utf8');
@@ -518,7 +548,9 @@ function renderNewPages(posts, cards) {
       .replace(/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitter:description" content="${escapeHtml(description)}">`)
       .replace(/<meta name="twitter:image" content="[^"]*">/, `<meta name="twitter:image" content="${escapeHtml(schemaImage(post))}">`)
       .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, postSchema(post, canonical, description));
-    const scopedHead = post.slug === 'wisdom-teeth-removal-recovery'
+    const scopedHead = post.slug === 'how-much-does-cosmetic-dentistry-cost'
+      ? pageHead.replace('</head>', `${cosmeticDentistryCostHowToSchema()}\n</head>`)
+      : post.slug === 'wisdom-teeth-removal-recovery'
       ? pageHead.replace('</head>', `${wisdomTeethRemovalRecoveryHowToSchema()}\n</head>`)
       : post.slug === 'how-long-does-wisdom-teeth-removal-take'
         ? pageHead.replace('</head>', `${wisdomTeethRemovalHowToSchema()}\n</head>`)
