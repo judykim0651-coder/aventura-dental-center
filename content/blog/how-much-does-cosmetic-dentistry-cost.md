@@ -2,8 +2,10 @@
 url: "/blog/how-much-does-cosmetic-dentistry-cost"
 date: "2026-12-12"
 title: "How Much Does Cosmetic Dentistry Cost?"
+searchTitle: "Cosmetic Dentistry Cost Guide | Aventura Dental Center"
 readTime: 12
 description: "How much does cosmetic dentistry cost? See why estimates change by service, teeth, prep, and visits, then plan a personal quote in Aventura."
+searchDescription: "Cosmetic dentistry cost in Aventura varies by service, teeth, preparation, and visits—not one fixed fee. Read the guide and plan your consultation questions."
 featuredImage: "https://zleague-public-prod.s3.us-east-2.amazonaws.com/article_images/9d7ec1e1-7adf-47e1-a665-8721fdf726a1/how-much-does-cosmetic-dentistry-cost-186417.webp"
 id: "item_w8zatf54es0hx74zj8amht8bk4"
 ---
